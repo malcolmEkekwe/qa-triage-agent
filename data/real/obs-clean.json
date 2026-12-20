@@ -1,0 +1,13 @@
+{
+  "id": "OBS-CLEAN",
+  "title": "Playwright run summary",
+  "origin": "observed",
+  "evidence": [
+    {
+      "id": "run",
+      "kind": "run",
+      "source": "results.json",
+      "text": "Unexpected: 0; Flaky: 0; Skipped: 0; Passed: 42"
+    }
+  ]
+}

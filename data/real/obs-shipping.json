@@ -1,0 +1,31 @@
+{
+  "id": "OBS-SHIPPING",
+  "title": "Intentional $100 shipping threshold defect",
+  "origin": "observed",
+  "evidence": [
+    {
+      "id": "requirement-assertion",
+      "kind": "assertion",
+      "source": "seeded-defect.json + requirements.md",
+      "text": "Business rule: free shipping begins at an inclusive subtotal of $100.\nError: Shipping must be free at the $100 inclusive boundary\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 0\nReceived: 600"
+    },
+    {
+      "id": "attempts",
+      "kind": "retry",
+      "source": "results.json",
+      "text": "Attempt 1: failed"
+    },
+    {
+      "id": "err-1",
+      "kind": "assertion",
+      "source": "results.json",
+      "text": "Error: Shipping must be free at the $100 inclusive boundary\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 0\nReceived: 600"
+    },
+    {
+      "id": "trace-1",
+      "kind": "trace",
+      "source": "trace.zip:test.trace",
+      "text": "Error: Shipping must be free at the $100 inclusive boundary\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 0\nReceived: 600"
+    }
+  ]
+}

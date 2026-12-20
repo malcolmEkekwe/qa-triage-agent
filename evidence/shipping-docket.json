@@ -1,0 +1,26 @@
+{
+  "docket": {
+    "case_id": "OBS-SHIPPING",
+    "case_origin": "observed",
+    "provider": "rule-baseline",
+    "evidence_digest": "b61bab0fff271aec5437464290a0d7365182dc7e8c27fa2735f60009b68a1a2d",
+    "category": "product",
+    "disposition": "review_required",
+    "recommendation": "Draft a product defect for review; reproduce against the requirement.",
+    "citations": [
+      {
+        "id": "requirement-assertion",
+        "quote": "Business rule: free shipping begins at an inclusive subtotal of $100.\nError: Shipping must be free at the $100 inclusive boundary\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 0\nReceived: 600"
+      }
+    ],
+    "reasons": [],
+    "inspected": [
+      "attempts",
+      "err-1",
+      "requirement-assertion",
+      "trace-1"
+    ],
+    "calls": 2
+  },
+  "digest": "bf7d6d8f10007f239ffd7dd308fb7e1c93e278e7fa56b08b0ee7d07f1a615eca"
+}

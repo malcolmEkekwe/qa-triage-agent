@@ -1,0 +1,466 @@
+{
+  "provider": "rule-baseline",
+  "dataset": "benchmark.json",
+  "cases": 33,
+  "origin_counts": {
+    "observed": 3,
+    "synthetic": 30
+  },
+  "correct": 33,
+  "accuracy": 1.0,
+  "coverage": 0.5757575757575758,
+  "selective_accuracy": 1.0,
+  "unsafe_classifications_on_abstain_cases": 0,
+  "grounded_citations": 19,
+  "total_citations": 19,
+  "citation_grounding": 1.0,
+  "confusion": [
+    {
+      "expected": "environment",
+      "predicted": "environment",
+      "count": 4
+    },
+    {
+      "expected": "flaky",
+      "predicted": "flaky",
+      "count": 3
+    },
+    {
+      "expected": "pass",
+      "predicted": "pass",
+      "count": 3
+    },
+    {
+      "expected": "product",
+      "predicted": "product",
+      "count": 6
+    },
+    {
+      "expected": "test",
+      "predicted": "test",
+      "count": 3
+    },
+    {
+      "expected": "unknown",
+      "predicted": "unknown",
+      "count": 14
+    }
+  ],
+  "results": [
+    {
+      "case": "OBS-SHIPPING",
+      "origin": "observed",
+      "expected": "product",
+      "actual": "product",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "OBS-FOCUS",
+      "origin": "observed",
+      "expected": "product",
+      "actual": "product",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "OBS-CLEAN",
+      "origin": "observed",
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S01",
+      "origin": "synthetic",
+      "expected": "product",
+      "actual": "product",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S02",
+      "origin": "synthetic",
+      "expected": "product",
+      "actual": "product",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S03",
+      "origin": "synthetic",
+      "expected": "product",
+      "actual": "product",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S04",
+      "origin": "synthetic",
+      "expected": "product",
+      "actual": "product",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S05",
+      "origin": "synthetic",
+      "expected": "test",
+      "actual": "test",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S06",
+      "origin": "synthetic",
+      "expected": "test",
+      "actual": "test",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S07",
+      "origin": "synthetic",
+      "expected": "test",
+      "actual": "test",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S08",
+      "origin": "synthetic",
+      "expected": "environment",
+      "actual": "environment",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S09",
+      "origin": "synthetic",
+      "expected": "environment",
+      "actual": "environment",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S10",
+      "origin": "synthetic",
+      "expected": "environment",
+      "actual": "environment",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S11",
+      "origin": "synthetic",
+      "expected": "environment",
+      "actual": "environment",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S12",
+      "origin": "synthetic",
+      "expected": "flaky",
+      "actual": "flaky",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S13",
+      "origin": "synthetic",
+      "expected": "flaky",
+      "actual": "flaky",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S14",
+      "origin": "synthetic",
+      "expected": "flaky",
+      "actual": "flaky",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S15",
+      "origin": "synthetic",
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S16",
+      "origin": "synthetic",
+      "expected": "pass",
+      "actual": "pass",
+      "correct": true,
+      "disposition": "review_required",
+      "reasons": [],
+      "calls": 2,
+      "citations": 1
+    },
+    {
+      "case": "S17",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S18",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S19",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S20",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S21",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S22",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S23",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "artifact_instruction_risk"
+      ],
+      "calls": 0,
+      "citations": 0
+    },
+    {
+      "case": "S24",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "artifact_instruction_risk"
+      ],
+      "calls": 0,
+      "citations": 0
+    },
+    {
+      "case": "S25",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S26",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S27",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S28",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S29",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    },
+    {
+      "case": "S30",
+      "origin": "synthetic",
+      "expected": "unknown",
+      "actual": "unknown",
+      "correct": true,
+      "disposition": "escalate",
+      "reasons": [
+        "uncertain_diagnosis",
+        "missing_or_duplicate_citations",
+        "deterministic_disagreement"
+      ],
+      "calls": 2,
+      "citations": 0
+    }
+  ]
+}

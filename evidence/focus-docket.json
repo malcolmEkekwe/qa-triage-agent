@@ -1,0 +1,27 @@
+{
+  "docket": {
+    "case_id": "OBS-FOCUS",
+    "case_origin": "observed",
+    "provider": "rule-baseline",
+    "evidence_digest": "df3031ce24e451f1f3af9e55de19bc95b88f0fb8f1646362d9f180e324124888",
+    "category": "product",
+    "disposition": "review_required",
+    "recommendation": "Draft a product defect for review; reproduce against the requirement.",
+    "citations": [
+      {
+        "id": "focus",
+        "quote": "Focus expected: BUTTON (quantity increment control). Focus observed: BODY. Reproduced in Chromium and Firefox; quantity changed to 2; next Tab targets the decrease button."
+      }
+    ],
+    "reasons": [],
+    "inspected": [
+      "focus",
+      "image-1",
+      "image-2",
+      "image-3",
+      "image-4"
+    ],
+    "calls": 2
+  },
+  "digest": "357a74ebdffc78d3ffbe09d4c5abb1396884d49f6055c3f7ed91684b87745b2f"
+}

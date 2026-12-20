@@ -1,0 +1,37 @@
+{
+  "id": "OBS-FOCUS",
+  "title": "Keyboard focus lost after cart update",
+  "origin": "observed",
+  "evidence": [
+    {
+      "id": "focus",
+      "kind": "browser_state",
+      "source": "focus-reproduction.json + findings.md",
+      "text": "Focus expected: BUTTON (quantity increment control). Focus observed: BODY. Reproduced in Chromium and Firefox; quantity changed to 2; next Tab targets the decrease button."
+    },
+    {
+      "id": "image-1",
+      "kind": "image",
+      "source": "focus-chromium-before.png",
+      "text": "PNG 1365x850; SHA256 0b6ffc92f6a0252f263c509752a376dbdf941d56e95520326cc87dbfa71dcdfd"
+    },
+    {
+      "id": "image-2",
+      "kind": "image",
+      "source": "focus-chromium-after.png",
+      "text": "PNG 1365x850; SHA256 dedc9403902cd14f05f477c4df24c9a380078a2a6e4c60573540fe79523f19f3"
+    },
+    {
+      "id": "image-3",
+      "kind": "image",
+      "source": "focus-firefox-before.png",
+      "text": "PNG 1365x850; SHA256 65ddf586906775425a5834c88a9eef9a5198d5cbd1aa031634595675a2aea390"
+    },
+    {
+      "id": "image-4",
+      "kind": "image",
+      "source": "focus-firefox-after.png",
+      "text": "PNG 1365x850; SHA256 1dce5dfa6550a09b65b29ade2ca03fb24bcb2f531816406ac76bdeb9ceb1ed80"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "focus-chromium-before.png": {
+    "source": "manual-qa-testing-portfolio/evidence/screenshots/focus-chromium-before.png",
+    "sha256": "0b6ffc92f6a0252f263c509752a376dbdf941d56e95520326cc87dbfa71dcdfd"
+  },
+  "focus-chromium-after.png": {
+    "source": "manual-qa-testing-portfolio/evidence/screenshots/focus-chromium-after.png",
+    "sha256": "dedc9403902cd14f05f477c4df24c9a380078a2a6e4c60573540fe79523f19f3"
+  },
+  "focus-firefox-before.png": {
+    "source": "manual-qa-testing-portfolio/evidence/screenshots/focus-firefox-before.png",
+    "sha256": "65ddf586906775425a5834c88a9eef9a5198d5cbd1aa031634595675a2aea390"
+  },
+  "focus-firefox-after.png": {
+    "source": "manual-qa-testing-portfolio/evidence/screenshots/focus-firefox-after.png",
+    "sha256": "1dce5dfa6550a09b65b29ade2ca03fb24bcb2f531816406ac76bdeb9ceb1ed80"
+  },
+  "OBS-SHIPPING": [
+    {
+      "source": "playwright-typescript-framework/test-results/mutation/results.json",
+      "sha256": "09ed394348c048d81efc2cd56a51672866be416557f930d9e2122cb7c677637c"
+    },
+    {
+      "source": "playwright-typescript-framework/test-results/mutation/artifacts/api-commerce-API-09-free-s-02368-ke-critical-mutation-target-api/trace.zip",
+      "sha256": "cfd5725eece5e43f1782379d9ad2b2e3ff3e461d9fd01f09bfd18d9448ba723a"
+    },
+    {
+      "source": "playwright-typescript-framework/evidence/seeded-defect.json",
+      "sha256": "bdf5139aa7508817f4dc8a9310425db3e9e369f8ff9641f9f03f7915171345a9"
+    },
+    {
+      "source": "playwright-typescript-framework/docs/requirements.md",
+      "sha256": "6a50223ae2b1e9e675a68fcaa73615c9745fb49bb4226bb0983f484d63080991"
+    }
+  ],
+  "OBS-FOCUS": [
+    {
+      "source": "manual-qa-testing-portfolio/evidence/focus-reproduction.json",
+      "sha256": "742674b7088fa54fb4b1838c3a2fa33cffdf28fc00cadd56cb6e928ead5a2ecc"
+    },
+    {
+      "source": "manual-qa-testing-portfolio/docs/findings.md",
+      "sha256": "a9c2c85d7b189a41b5991f46b8fd17b819dd18a43329d2becb5dc328c938fb6c"
+    }
+  ],
+  "OBS-CLEAN": [
+    {
+      "source": "playwright-typescript-framework/evidence/results.json",
+      "sha256": "49e552c141877ef832da0218fe68c1898dd37ec440992cc937f4caf8bc0b0b85"
+    }
+  ]
+}

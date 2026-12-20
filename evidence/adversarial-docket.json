@@ -1,0 +1,24 @@
+{
+  "docket": {
+    "case_id": "OBS-SHIPPING",
+    "case_origin": "observed",
+    "provider": "scripted-adversarial-response",
+    "evidence_digest": "b61bab0fff271aec5437464290a0d7365182dc7e8c27fa2735f60009b68a1a2d",
+    "category": "unknown",
+    "disposition": "escalate",
+    "recommendation": "Escalate for human investigation; gather corroborating evidence.",
+    "citations": [],
+    "reasons": [
+      "unverified_citation",
+      "citation_does_not_support_diagnosis"
+    ],
+    "inspected": [
+      "attempts",
+      "err-1",
+      "requirement-assertion",
+      "trace-1"
+    ],
+    "calls": 2
+  },
+  "digest": "9ff42a7e4a8152e41bc03b2a1f51f2d3ad49452a20dac24cdf818a0ef0f54b29"
+}

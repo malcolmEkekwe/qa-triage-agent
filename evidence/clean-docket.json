@@ -1,0 +1,23 @@
+{
+  "docket": {
+    "case_id": "OBS-CLEAN",
+    "case_origin": "observed",
+    "provider": "rule-baseline",
+    "evidence_digest": "06bbce53df120fa1d269ead783d063a59559a4f81955dc8967e960e01f06dc88",
+    "category": "pass",
+    "disposition": "review_required",
+    "recommendation": "Record the successful run for reviewer acknowledgement.",
+    "citations": [
+      {
+        "id": "run",
+        "quote": "Unexpected: 0; Flaky: 0; Skipped: 0; Passed: 42"
+      }
+    ],
+    "reasons": [],
+    "inspected": [
+      "run"
+    ],
+    "calls": 2
+  },
+  "digest": "9389fb6ecf5853d8c092c384eb650fcf8f999f5d27a898a84c95e562c4898d95"
+}
